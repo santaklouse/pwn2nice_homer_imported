@@ -170,7 +170,7 @@ its own thread and its `ExitProcess` import is redirected to
 
 ## Honest limits
 
-* Homer payloads are self-contained, so the key is a deterministic function of
+* Homer payloads are self-contained so the key is a deterministic function of
   the payload bytes: a determined analyst can always unpack by emulating or
   disassembling the stub. Static defenses make extraction require program
   understanding instead of byte-offset lookup; they do not provide
@@ -186,5 +186,3 @@ its own thread and its `ExitProcess` import is redirected to
 * There is no hosted debug build; the release loader is raw shellcode, so
   debug it by attaching to the host process.
 
-The reasoning behind the loader design, and the full `LoadLibrary` path it is
-derived from, is in [here](https://twili8.github.io/2026/11/05/ntdll.html)!
